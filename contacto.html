@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto | CRHS Technology</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="checkout-page">
+
+<div class="top-strip">
+  <div class="top-strip-inner">
+    <span>✦ Suministros para tu hogar, estudio y negocio</span>
+    <span>Atención al cliente · Panamá</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="CRHS Technology, inicio">
+    <img class="brand-logo" src="logo/logo_crhs.png" alt="Logo CRHS Technology">
+    <span class="brand-name">CRHS <b>Technology</b></span>
+  </a>
+
+  <form class="header-search" id="busquedaHeader">
+    <input id="buscadorHeader" type="search" placeholder="Buscar productos..." aria-label="Buscar productos">
+    <button type="submit" aria-label="Buscar">⌕</button>
+  </form>
+
+  <a class="header-contact" href="contacto.html">
+    <small>¿Necesitas ayuda?</small>
+    <strong>Contáctanos <span aria-hidden="true">→</span></strong>
+  </a>
+    <a class="header-cart" href="carrito.html">
+    <span class="cart-bag">🛒</span>
+    <span>
+      <small>Tu compra</small>
+      <strong>Carrito <b class="cart-count">0</b></strong>
+    </span>
+  </a>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+
+  <nav class="nav" id="mainNav">
+    <a href="index.html">Inicio</a>
+    <a href="productos.html">Catálogo</a>
+    <a href="favoritos.html">Favoritos <span class="favorites-count">0</span></a><a href="carrito.html">Carrito <span class="cart-count">0</span></a>
+    <a class="active" href="contacto.html">Contacto</a>
+  </nav>
+</header>
+
+<div class="page-layout">
+<main class="container page-section">
+  <div class="section-heading">
+    <span class="eyebrow">ÚLTIMO PASO</span>
+    <h1>Datos del cliente</h1>
+    <p>Completa tus datos para simular el proceso de compra.</p>
+  </div>
+
+  <div class="checkout-layout">
+    <form id="formularioCompra" class="form-card">
+      <div class="form-grid">
+
+        <div class="field">
+          <label for="nombre">Nombre completo *</label>
+          <input id="nombre" name="nombre" required autocomplete="name">
+        </div>
+
+        <div class="field">
+          <label for="cedula">Cédula (opcional)</label>
+          <input id="cedula" name="cedula">
+        </div>
+
+        <div class="field">
+          <label for="correo">Correo electrónico *</label>
+          <input id="correo" name="correo" type="email" required autocomplete="email">
+        </div>
+
+        <div class="field">
+          <label for="telefono">Teléfono *</label>
+          <input id="telefono" name="telefono" type="tel" required autocomplete="tel" inputmode="tel" placeholder="Ej. 6000-0000">
+        </div>
+
+        <div class="field full-field">
+          <label for="direccion">Dirección de entrega *</label>
+          <textarea id="direccion" name="direccion" rows="3" required></textarea>
+        </div>
+
+        <div class="field">
+          <label for="entrega">Método de entrega *</label>
+          <select id="entrega" name="entrega" required>
+            <option value="">Selecciona una opción</option>
+            <option value="Retiro en punto acordado">Retiro en punto acordado · Gratis</option>
+            <option value="Entrega a domicilio">Entrega a domicilio · B/. 5.00</option>
+          </select>
+        </div>
+
+        <div class="field full-field">
+          <span class="field-label">Método de pago <span aria-hidden="true">*</span></span>
+          <small class="payment-help">Selecciona una opción para continuar con tu pedido.</small>
+          <div class="payment-options" role="radiogroup" aria-label="Selecciona tu método de pago">
+            <label class="payment-option"><input type="radio" name="metodoPago" value="Tarjeta de crédito Visa" required><span class="payment-logo visa">VISA</span><span>Crédito Visa</span></label>
+            <label class="payment-option"><input type="radio" name="metodoPago" value="Tarjeta de débito Visa"><span class="payment-logo visa">VISA</span><span>Débito Visa</span></label>
+            <label class="payment-option"><input type="radio" name="metodoPago" value="Tarjeta de crédito Mastercard"><span class="payment-logo mastercard"><i></i><i></i></span><span>Crédito Mastercard</span></label>
+            <label class="payment-option"><input type="radio" name="metodoPago" value="Tarjeta de débito Mastercard"><span class="payment-logo mastercard"><i></i><i></i></span><span>Débito Mastercard</span></label>
+            <label class="payment-option"><input type="radio" name="metodoPago" value="Tarjeta American Express"><span class="payment-logo amex">AMEX</span><span>American Express</span></label>
+            <label class="payment-option"><input type="radio" name="metodoPago" value="Yappy"><span class="payment-logo yappy">Yappy</span><span>Yappy</span></label>
+            <label class="payment-option"><input type="radio" name="metodoPago" value="Transferencia bancaria"><span class="payment-logo generic">▤</span><span>Transferencia bancaria</span></label>
+            <label class="payment-option"><input type="radio" name="metodoPago" value="ACH"><span class="payment-logo generic">ACH</span><span>ACH</span></label>
+            <label class="payment-option"><input type="radio" name="metodoPago" value="PayPal"><span class="payment-logo paypal">PayPal</span><span>PayPal</span></label>
+            <label class="payment-option"><input type="radio" name="metodoPago" value="Efectivo"><span class="payment-logo generic">＄</span><span>Efectivo</span></label>
+            <label class="payment-option"><input type="radio" name="metodoPago" value="Pago contra entrega"><span class="payment-logo generic">⌂</span><span>Pago contra entrega</span></label>
+          </div>
+        </div>
+      </div>
+
+      <button class="btn btn-primary full checkout-submit" type="submit">Confirmar pedido</button>
+      <div id="mensajeCompra" aria-live="polite"></div>
+    </form>
+
+    <aside class="summary-card checkout-summary">
+      <h2>Tu pedido</h2>
+      <div id="resumenProductos"></div>
+      <div class="promo-box">
+        <label for="codigoDescuento">Código promocional</label>
+        <div class="promo-entry">
+          <input id="codigoDescuento" type="text" placeholder="Ej. CRHS10" autocomplete="off">
+          <button id="aplicarDescuento" type="button" class="btn btn-primary">Aplicar</button>
+        </div>
+        <small id="mensajeDescuento" aria-live="polite">Prueba CRHS10 para obtener 10% de descuento.</small>
+      </div>
+      <div class="summary-line"><span>Subtotal</span><strong>B/. <span id="subtotalFormulario">0.00</span></strong></div>
+      <div class="summary-line discount-line"><span>Descuento</span><strong>− B/. <span id="descuentoFormulario">0.00</span></strong></div>
+      <div class="summary-line"><span>Entrega</span><strong>B/. <span id="envioFormulario">0.00</span></strong></div>
+      <div class="summary-line total-line">
+        <span>Total a pagar</span>
+        <strong>B/. <span id="totalFormulario">0.00</span></strong>
+      </div>
+      <div class="payment-trust"><span>🔒</span> Selecciona tu forma de pago preferida</div>
+
+      <a class="back-link" href="carrito.html">← Volver al carrito</a>
+    </aside>
+  </div>
+</main>
+</div>
+
+<footer class="footer">
+  <div class="container footer-main">
+    <section class="footer-brand">
+      <a class="footer-logo" href="index.html" aria-label="CRHS Technology, inicio">
+        <img src="logo/logo_crhs.png" alt="CRHS Technology">
+        <span><strong>CRHS</strong><small>TECHNOLOGY</small></span>
+      </a>
+      <p>Soluciones prácticas para tu hogar, estudio y negocio. Explora nuestro catálogo y encuentra lo que necesitas en un solo lugar.</p>
+      <span class="footer-location"><span aria-hidden="true">⌖</span> Panamá</span>
+    </section>
+    <section class="footer-column">
+      <h3>Explora</h3>
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Catálogo completo</a>
+      <a href="carrito.html">Mi carrito</a>
+      <a href="contacto.html">Contáctanos</a>
+    </section>
+    <section class="footer-column">
+      <h3>Categorías</h3>
+<a href="productos.html?categoria=computadores">Computadores</a>
+<a href="productos.html?categoria=celulares">Celulares</a>
+<a href="productos.html?categoria=audio-video">Audio y video</a>
+<a href="productos.html?categoria=impresion-redes">Impresión y redes</a>
+<a href="productos.html?categoria=accesorios">Accesorios</a>
+    </section>
+    <section class="footer-column footer-help">
+      <h3>¿Necesitas ayuda?</h3>
+      <p>Estamos aquí para orientarte durante tu recorrido por la tienda.</p>
+      <a class="footer-contact-link" href="contacto.html">Ir a contacto <span aria-hidden="true">→</span></a>
+      <div class="footer-note"><span aria-hidden="true">✓</span> Atención e información de productos</div>
+    </section>
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>© 2026 CRHS Technology. Todos los derechos reservados.</p>
+      <p>Diseño y proyecto: Carolyn Herrera</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/funciones.js"></script>
+</body>
+</html>

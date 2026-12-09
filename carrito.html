@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrito | CRHS Technology</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="cart-page">
+
+<div class="top-strip">
+  <div class="top-strip-inner">
+    <span>✦ Suministros para tu hogar, estudio y negocio</span>
+    <span>Atención al cliente · Panamá</span>
+  </div>
+</div>
+
+<header class="site-header">
+  <a class="brand" href="index.html" aria-label="CRHS Technology, inicio">
+    <img class="brand-logo" src="logo/logo_crhs.png" alt="Logo CRHS Technology">
+    <span class="brand-name">CRHS <b>Technology</b></span>
+  </a>
+
+  <form class="header-search" id="busquedaHeader">
+    <input id="buscadorHeader" type="search" placeholder="Buscar productos..." aria-label="Buscar productos">
+    <button type="submit" aria-label="Buscar">⌕</button>
+  </form>
+
+  <a class="header-contact" href="contacto.html">
+    <small>¿Necesitas ayuda?</small>
+    <strong>Contáctanos <span aria-hidden="true">→</span></strong>
+  </a>
+    <a class="header-cart" href="carrito.html">
+    <span class="cart-bag">🛒</span>
+    <span>
+      <small>Tu compra</small>
+      <strong>Carrito <b class="cart-count">0</b></strong>
+    </span>
+  </a>
+
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+
+  <nav class="nav" id="mainNav">
+    <a href="index.html">Inicio</a>
+    <a href="productos.html">Catálogo</a>
+    <a href="favoritos.html">Favoritos <span class="favorites-count">0</span></a><a class="active" href="carrito.html">Carrito <span class="cart-count">0</span></a>
+    <a href="contacto.html">Contacto</a>
+  </nav>
+</header>
+
+<div class="page-layout">
+<main class="container page-section">
+  <div class="section-heading">
+    <span class="eyebrow">TUS COMPRAS</span>
+    <h1>Mi carrito</h1>
+    <p>Revisa tus productos antes de continuar.</p>
+  </div>
+
+  <div class="cart-layout">
+    <div id="carritoContenido" class="cart-items"></div>
+
+    <aside class="summary-card">
+      <h2>Resumen del pedido</h2>
+
+      <div class="summary-line">
+        <span>Subtotal</span>
+        <strong>B/. <span id="subtotalCarrito">0.00</span></strong>
+      </div>
+
+      <div class="summary-line total-line">
+        <span>Total</span>
+        <strong>B/. <span id="totalCarrito">0.00</span></strong>
+      </div>
+
+      <a class="btn btn-primary full" id="continuarCompra" href="contacto.html">
+        Continuar compra →
+      </a>
+
+      <button class="btn btn-danger full" id="vaciarCarrito" type="button">
+        Vaciar carrito
+      </button>
+
+      <a class="back-link" href="productos.html">← Seguir comprando</a>
+    </aside>
+  </div>
+</main>
+</div>
+
+<footer class="footer">
+  <div class="container footer-main">
+    <section class="footer-brand">
+      <a class="footer-logo" href="index.html" aria-label="CRHS Technology, inicio">
+        <img src="logo/logo_crhs.png" alt="CRHS Technology">
+        <span><strong>CRHS</strong><small>TECHNOLOGY</small></span>
+      </a>
+      <p>Soluciones prácticas para tu hogar, estudio y negocio. Explora nuestro catálogo y encuentra lo que necesitas en un solo lugar.</p>
+      <span class="footer-location"><span aria-hidden="true">⌖</span> Panamá</span>
+    </section>
+    <section class="footer-column">
+      <h3>Explora</h3>
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Catálogo completo</a>
+      <a href="carrito.html">Mi carrito</a>
+      <a href="contacto.html">Contáctanos</a>
+    </section>
+    <section class="footer-column">
+      <h3>Categorías</h3>
+<a href="productos.html?categoria=computadores">Computadores</a>
+<a href="productos.html?categoria=celulares">Celulares</a>
+<a href="productos.html?categoria=audio-video">Audio y video</a>
+<a href="productos.html?categoria=impresion-redes">Impresión y redes</a>
+<a href="productos.html?categoria=accesorios">Accesorios</a>
+    </section>
+    <section class="footer-column footer-help">
+      <h3>¿Necesitas ayuda?</h3>
+      <p>Estamos aquí para orientarte durante tu recorrido por la tienda.</p>
+      <a class="footer-contact-link" href="contacto.html">Ir a contacto <span aria-hidden="true">→</span></a>
+      <div class="footer-note"><span aria-hidden="true">✓</span> Atención e información de productos</div>
+    </section>
+  </div>
+  <div class="footer-bottom">
+    <div class="container footer-bottom-inner">
+      <p>© 2026 CRHS Technology. Todos los derechos reservados.</p>
+      <p>Diseño y proyecto: Carolyn Herrera</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/funciones.js"></script>
+</body>
+</html>
